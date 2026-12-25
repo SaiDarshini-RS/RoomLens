@@ -1,0 +1,30 @@
+# Java compiled files
+out/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaging build folders
+packaging-input/
+packaged/
+installers/
+
+# Local application launcher
+Run RoomLens.bat
+
+# Generated model files (can be regenerated)
+models/*.model
+
+# Generated application JAR
+RoomLens.jar

@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: com.roomlensar.App
+Class-Path: lib/gson-2.15.0.jar
+ lib/weka-stable-3.8.7.jar lib/bounce-0.18.jar
+ 
